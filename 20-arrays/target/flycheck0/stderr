@@ -1,0 +1,4 @@
+    Checking demo v0.1.0 (/Users/jiten/workspace/training/rust-programming-batch-nov-dec-2026/20-arrays)
+error: could not compile `demo` (bin "demo" test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `demo` (bin "demo") due to 1 previous error
