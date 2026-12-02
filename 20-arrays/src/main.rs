@@ -31,7 +31,7 @@ fn main() {
 
     let mut arr2: [i32; 10] = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
 
-    let sum = sum_of_array(arr2);
+    // let sum = sum_of_array(arr2);
 }
 
 fn add_to_array(mut arr: [i32; 5], v: i32) {
